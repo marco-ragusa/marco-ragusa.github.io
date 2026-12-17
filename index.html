@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marco Ragusa – DevOps &amp; SRE Engineer</title>
+  <meta name="description" content="Marco Ragusa, DevOps and SRE engineer based in Switzerland. Kubernetes, infrastructure as code, CI/CD and observability for banking and high-traffic streaming platforms." />
+  <link rel="canonical" href="https://marco-ragusa.github.io/" />
+  <meta name="theme-color" content="#f3f4f1" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#12191e" media="(prefers-color-scheme: dark)" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://marco-ragusa.github.io/" />
+  <meta property="og:site_name" content="Marco Ragusa" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Marco Ragusa, DevOps &amp; SRE Engineer" />
+  <meta property="og:description" content="DevOps and SRE engineer based in Switzerland. Kubernetes, observability, infrastructure as code and CI/CD." />
+  <meta property="og:image" content="https://marco-ragusa.github.io/assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Marco Ragusa, DevOps &amp; SRE Engineer" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Marco Ragusa",
+    "jobTitle": "DevOps & SRE Engineer",
+    "url": "https://marco-ragusa.github.io/",
+    "image": "https://marco-ragusa.github.io/assets/og-image.png",
+    "email": "mailto:marco.ragusa.1996@gmail.com",
+    "address": { "@type": "PostalAddress", "addressCountry": "CH" },
+    "sameAs": ["https://linkedin.com/in/mragusa-1996"],
+    "knowsLanguage": ["it", "en", "de"],
+    "knowsAbout": [
+      "DevOps", "Site Reliability Engineering", "Incident Management",
+      "Kubernetes", "Docker", "Helm", "ArgoCD",
+      "Infrastructure as Code", "Ansible", "Terraform",
+      "CI/CD", "Jenkins", "GitLab CI", "GitHub Actions",
+      "Observability", "OpenTelemetry", "Prometheus", "Grafana", "Loki",
+      "AWS", "Oracle Cloud Infrastructure", "Linux"
+    ]
+  }
+  </script>
+
+  <!-- Apply the saved or system theme before first paint -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preload" href="assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <nav class="nav" aria-label="Sections">
+        <a href="#experience">Experience</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.75" />
+          <path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap">
+        <h1 id="name" class="hero-name">Marco Ragusa</h1>
+        <p class="hero-role">DevOps &amp; SRE engineer, based in Switzerland</p>
+        <p class="hero-lede">
+          I've worked in DevOps and site reliability since 2019, building CI/CD pipelines, automating infrastructure provisioning and running Kubernetes in production.
+          My experience spans private cloud infrastructure at WIIT, streaming platforms serving millions of concurrent users at Sky Italia and banking systems at Cornèr Banca and Avaloq in Switzerland.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="mailto:marco.ragusa.1996@gmail.com">Email me</a>
+          <a class="text-link" href="https://linkedin.com/in/mragusa-1996" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+
+        <!-- Career as a status-page uptime strip: one bar per month, built by script.js from the roles below -->
+        <figure class="uptime" data-uptime>
+          <figcaption class="uptime-head">
+            <span>Uptime since June 2017</span>
+            <span class="uptime-total" data-uptime-total></span>
+          </figcaption>
+          <div class="uptime-strip" data-uptime-strip></div>
+          <div class="uptime-tip" data-uptime-tip role="status" aria-live="polite"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <h2 id="experience-title" class="section-title">Experience</h2>
+
+        <ol class="roles">
+
+          <li class="role" id="avaloq" data-start="2026-01" data-company="Avaloq">
+            <div class="role-meta">
+              <p class="role-dates"><time datetime="2026-01">Jan 2026</time> – present</p>
+              <p class="role-place">Bioggio, Switzerland</p>
+              <p class="role-length" data-role-length></p>
+            </div>
+            <div class="role-body">
+              <h3 class="role-title">DevOps / Observability Engineer</h3>
+              <p class="role-org">Avaloq, <span>via Alten Consulting</span></p>
+              <ul class="role-points">
+                <li>Run the observability stack on Kubernetes in Oracle Cloud Infrastructure (OCI), using Prometheus for metrics, Loki for logs, Grafana for dashboards and Alertmanager for alert routing.</li>
+                <li>Helped define what to monitor across cloud services and distributed Kubernetes clusters during migrations for major banks. Supported production cutovers outside business hours.</li>
+                <li>Respond to out-of-hours alerts and incidents as part of the on-call rotation for production infrastructure, including OCI and Kubernetes. Escalate incidents to the teams responsible for the affected services when a fix falls outside my team's remit.</li>
+                <li>Manage monitoring workloads and PagerDuty configuration as code with Terraform. Deploy changes to the monitoring environment through GitOps workflows with GitHub Actions.</li>
+                <li>Configure OpenTelemetry components and pipelines to collect, transform and forward logs and metrics from platform services.</li>
+                <li>Write and maintain Prometheus alerting rules and build Grafana dashboards to monitor service health and investigate incidents.</li>
+                <li>Manage PagerDuty integrations, route alerts to the appropriate on-call teams and maintain escalation policies.</li>
+                <li>Develop and maintain collections of reusable Ansible roles to automate the deployment of monitoring agents across different environments.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role" id="corner-banca" data-start="2024-07" data-end="2025-12" data-company="Cornèr Banca">
+            <div class="role-meta">
+              <p class="role-dates"><time datetime="2024-07">Jul 2024</time> – <time datetime="2025-12">Dec 2025</time></p>
+              <p class="role-place">Bedano, Switzerland</p>
+              <p class="role-length" data-role-length></p>
+            </div>
+            <div class="role-body">
+              <h3 class="role-title">DevOps / SRE Engineer</h3>
+              <p class="role-org">Cornèr Banca SA, <span>via Alten Consulting</span></p>
+              <ul class="role-points">
+                <li>Designed and maintained Jenkins CI/CD pipelines to build and deploy banking applications.</li>
+                <li>Optimised container images to make builds more efficient and speed up deployments.</li>
+                <li>Automated application and virtual machine provisioning with Ansible. Used Infrastructure as Code (IaC) to standardise VM configurations across environments.</li>
+                <li>Managed day-to-day Kubernetes operations using Helm and administered Linux systems supporting the bank's applications.</li>
+                <li>Investigated production incidents using monitoring data and application traces to pinpoint failures.</li>
+                <li>Coordinated application releases with software vendors and supported deployments in the bank's environment.</li>
+                <li>Wrote Python and Bash scripts to automate recurring operational tasks and reduce manual work.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role" id="sky" data-start="2022-05" data-end="2024-07" data-company="Sky Italia">
+            <div class="role-meta">
+              <p class="role-dates"><time datetime="2022-05">May 2022</time> – <time datetime="2024-07">Jul 2024</time></p>
+              <p class="role-place">Milan, Italy</p>
+              <p class="role-length" data-role-length></p>
+            </div>
+            <div class="role-body">
+              <h3 class="role-title">DevOps / Streaming Engineer</h3>
+              <p class="role-org">Sky Italia S.r.l., <span>Streaming &amp; Broadcasting</span></p>
+              <ul class="role-points">
+                <li>Served as the primary on-call SRE during live Formula 1, Bundesliga and ATP tennis broadcasts. Investigated and resolved critical incidents within the time limits set by service level agreements (SLAs).</li>
+                <li>Maintained streaming platforms serving millions of concurrent users. Worked with teams across Sky to investigate production issues and improve platform reliability.</li>
+                <li>Handled day-to-day production operations for the AWS services used by the streaming platforms, including Amazon S3, CloudFront and EC2.</li>
+                <li>Used Kubernetes, Argo CD, Jenkins, Git and Python to configure and maintain streaming services and troubleshoot delivery issues.</li>
+                <li>Built dashboards in Grafana and Kibana to track service quality and viewer experience KPIs.</li>
+                <li>Used Prometheus, Checkmk and Conviva to monitor service performance and investigate changes in streaming quality.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role" id="wiit" data-start="2021-05" data-end="2022-04" data-company="WIIT">
+            <div class="role-meta">
+              <p class="role-dates"><time datetime="2021-05">May 2021</time> – <time datetime="2022-04">Apr 2022</time></p>
+              <p class="role-place">Milan, Italy</p>
+              <p class="role-length" data-role-length></p>
+            </div>
+            <div class="role-body">
+              <h3 class="role-title">DevOps / SRE Engineer</h3>
+              <p class="role-org">WIIT S.p.A., <span>Private Cloud</span></p>
+              <ul class="role-points">
+                <li>Designed and developed microservices for the company intranet using Python and FastAPI.</li>
+                <li>Packaged the services with Docker and deployed them using Docker Compose and Kubernetes.</li>
+                <li>Installed, configured and monitored Unix systems running on virtualised private cloud infrastructure.</li>
+                <li>Set up and maintained virtual machines in the private cloud environment.</li>
+                <li>Installed and maintained blade servers and contacted the hardware vendor to report faults.</li>
+                <li>Wrote Bash and Python scripts to automate routine operating system maintenance and reduce operational toil.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role" id="sorint-devops" data-start="2019-04" data-end="2021-05" data-company="Sorint.Lab">
+            <div class="role-meta">
+              <p class="role-dates"><time datetime="2019-04">Apr 2019</time> – <time datetime="2021-05">May 2021</time></p>
+              <p class="role-place">Italy</p>
+              <p class="role-length" data-role-length></p>
+            </div>
+            <div class="role-body">
+              <h3 class="role-title">DevOps Engineer / Application Maintenance</h3>
+              <p class="role-org">Sorint.Lab S.p.A., <span>IT Services</span></p>
+              <ul class="role-points">
+                <li>Maintained and troubleshot microservices written in PHP, Python and Go.</li>
+                <li>Used SQL to extract data from MySQL and built Grafana dashboards so business teams could track KPIs for their internal processes.</li>
+                <li>Served as the final escalation point for issues with MySQL data extraction and Grafana dashboards.</li>
+                <li>Worked with an Agile team to plan and deliver new features for existing applications.</li>
+                <li>Provided out-of-hours support during application deployments to production.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role" id="sorint-support" data-start="2017-06" data-end="2019-04" data-company="Sorint.Lab">
+            <div class="role-meta">
+              <p class="role-dates"><time datetime="2017-06">Jun 2017</time> – <time datetime="2019-04">Apr 2019</time></p>
+              <p class="role-place">Italy</p>
+              <p class="role-length" data-role-length></p>
+            </div>
+            <div class="role-body">
+              <h3 class="role-title">Technical Customer Support</h3>
+              <p class="role-org">Sorint.Lab S.p.A., <span>IT Services</span></p>
+              <ul class="role-points">
+                <li>Provided first-line technical support by phone, helping users with issues affecting IT services.</li>
+                <li>Monitored IT systems for signs of service disruption.</li>
+                <li>Followed established procedures to check that services were running as expected.</li>
+              </ul>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <div class="wrap">
+        <h2 id="stack-title" class="section-title">Stack</h2>
+        <dl class="rows">
+          <div class="row">
+            <dt>Containers &amp; orchestration</dt>
+            <dd>Kubernetes, Docker, Helm, ArgoCD</dd>
+          </div>
+          <div class="row">
+            <dt>Infrastructure as code</dt>
+            <dd>Ansible, Terraform</dd>
+          </div>
+          <div class="row">
+            <dt>CI/CD &amp; automation</dt>
+            <dd>Jenkins, GitLab CI, GitHub Actions, Python, Bash</dd>
+          </div>
+          <div class="row">
+            <dt>Observability &amp; monitoring</dt>
+            <dd>OpenTelemetry, Prometheus, Grafana, Loki, Alertmanager, Kibana, Elastic Stack</dd>
+          </div>
+          <div class="row">
+            <dt>Cloud &amp; platforms</dt>
+            <dd>AWS (S3, CloudFront, EC2), Oracle Cloud Infrastructure, Linux (RHEL, CentOS, Ubuntu), Windows</dd>
+          </div>
+          <div class="row">
+            <dt>Core competencies</dt>
+            <dd>Incident management, microservices architecture, SQL, system hardening</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="background" aria-labelledby="background-title">
+      <div class="wrap">
+        <h2 id="background-title" class="section-title">Education and languages</h2>
+        <dl class="rows">
+          <div class="row">
+            <dt>Education</dt>
+            <dd>Computer Science Technician Diploma, 2016</dd>
+          </div>
+          <div class="row">
+            <dt>Languages</dt>
+            <dd>
+              <ul class="langs">
+                <li>Italian, <span>native</span></li>
+                <li>English, <span>professional working proficiency</span></li>
+                <li>German, <span>basic</span></li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title" class="section-title">Contact</h2>
+        <p class="contact-note">Open to new opportunities and collaborations in DevOps, SRE and cloud infrastructure.</p>
+        <a class="contact-mail" href="mailto:marco.ragusa.1996@gmail.com">marco.ragusa.1996@gmail.com</a>
+        <p class="contact-alt">
+          Or find me on <a class="text-link" href="https://linkedin.com/in/mragusa-1996" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Marco Ragusa</p>
+      <p><a class="text-link" href="#main">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
